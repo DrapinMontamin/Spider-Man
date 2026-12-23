@@ -1,0 +1,245 @@
+body {
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+    cursor: url("images/head.cur") 0 0, auto;
+    min-height: 100vh;
+    min-width: 100vw;
+    color: white;
+}
+header {
+    background-image: url("images/fondHeader.jpg");
+    background-size: cover;
+    background-attachment: fixed;
+    min-width: 100vw;
+    min-height: 100vh;
+    border-bottom: 2px solid red;
+    box-shadow: 0 0 50px red;
+}
+a {
+    cursor: url("images/head.cur") 0 0, auto;
+}
+header nav {
+    display: flex;
+    flex-direction: row;
+    background: linear-gradient(0deg, red, black);
+    align-items: center;
+    padding: 10px;
+    border-bottom: 2px solid red;
+    box-shadow: 0 0 50px red;
+}
+nav img {
+    height: 50px;
+    width: auto;
+    margin-left: 75px;
+}
+nav h3 {
+    flex: 1;
+    margin: 20px;
+    text-decoration: underline;
+}
+nav ul {
+    flex: 3;
+    display: flex;
+    flex-direction: row;
+    justify-content: right;
+    list-style: none;
+    margin-left: auto;
+    margin-right: 5%;
+}
+nav li {
+    margin: 20px;
+}
+nav a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    border-radius: 4px;
+    background: linear-gradient(180deg, red, black);
+    box-shadow: 0 0 0 transparent;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+nav a:hover {
+    box-shadow: 0 0 30px blue;
+    transform: scale(1.05);
+}
+nav a:active {
+    transform: scale(0.95);
+}
+header div {
+    text-align: right;
+    margin: 20vh;
+}
+header div a {
+    color: white;
+    text-decoration: none;
+    margin: 20px;
+    padding: 10px;
+    border-radius: 3px;
+    box-shadow: 0 0 0 transparent;
+    transition: box-shadow 0.2s ease, color 0.2s ease, background-color 0.2s ease, color 0.2s ease, border 0.2s ease;
+}
+#filmsButton {
+    background-color: red;
+    animation: glow 4s linear infinite;
+}
+#filmsButton:hover {
+    background-color: white;
+    color: red;
+}
+#filmsButton:active {
+    background-color: red;
+    color: white;
+}
+#acteursButton {
+    background-color: black;
+    border: 1px solid red;
+    box-shadow: 0 0 0 transparent;
+    margin-right: 0;
+}
+#acteursButton:hover {
+    border: 1px solid red;
+    box-shadow: 0 0 30px blue;
+}
+#acteursButton:active {
+    border: 1px solid blue;
+    box-shadow: 0 0 30px red;
+}
+main {
+    padding: 10px;
+    border-bottom: 2px solid red;
+    box-shadow: 0 0 50px red;
+}
+main section {
+    margin: 10px;
+    background-color: red;
+    border-radius: 3px;
+    padding: 5px;
+    animation: glow 4s linear infinite;
+}
+main p {
+    text-indent: 40px;
+    text-align: justify;
+}
+main h3 {
+    text-decoration: underline;
+}
+main div {
+    display: flex;
+    border: 2px solid rgb(148, 0, 0);
+    border-radius: 3px;
+    padding: 10px;
+    background-color: black;
+    transition: border 0.2s ease;
+    max-height: 100vh;
+    margin: 10px;
+}
+main div:hover {
+    border: 2px solid white;
+}
+main div p, main div img {
+    margin: 20px;
+}
+main div p {
+    flex: 5;
+}
+main div img {
+    flex: 1;
+    max-height: 80vh;
+    max-width: 80vw;
+}
+footer {
+    display: flex;
+    min-height: 20vh;
+}
+footer div {
+    flex: 1;
+    display: flex;
+    padding: 20px;
+    align-items: center;
+}
+footer a {
+    color: white;
+    padding: 3px;
+    border-radius: 3px;
+    transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+footer a:hover {
+    background-color: red;
+    box-shadow: 0 8px 18px rgb(148, 0, 0);
+}
+footer a:active {
+    background-color: blue;
+    box-shadow: 0 8px 18px rgb(0, 0, 148);
+}
+#up {
+    cursor: url("images/head.cur") 0 0, auto;
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    padding: 3px;
+    border-radius: 3px;
+    background-color: red;
+    color: white;
+    border: 1px solid white;
+    text-decoration: none;
+    box-shadow: 0 0 0 transparent;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+#up:hover {
+    cursor: url("images/head.cur") 0 0, auto;
+    background-color: white;
+    color: red;
+    border-color: red;
+    box-shadow: 0 0 30px white;
+}
+#up:active {
+    cursor: url("images/head.cur") 0 0, auto;
+    background-color: red;
+    color: white;
+    border-color: white;
+    box-shadow: 0 0 30px red;
+}
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 30px blue;
+    }
+    17% {
+        box-shadow: 0 0 0 transparent;
+    }
+    33% {
+        box-shadow: 0 0 30px red;
+    }
+    50% {
+        box-shadow: 0 0 0 transparent;
+    }
+    66% {
+        box-shadow: 0 0 30px white;
+    }
+    85% {
+        box-shadow: 0 0 0 transparent;
+    }
+    100% {
+       box-shadow: 0 0 30px blue;
+    }
+}
+@media (max-width: 600px) {
+    header nav, nav ul, nav img {
+        flex-direction: column;
+        text-align: center;
+        margin: 0;
+    }
+    header div {
+        margin: 0;
+        text-align: center;
+        background-color: rgba(0, 0, 255, 0.7);
+    }
+    #up {
+        display: none;
+    }
+    main div {
+        flex-direction: column;
+    }
+}
